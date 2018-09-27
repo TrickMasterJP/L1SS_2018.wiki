@@ -18,3 +18,6 @@
 
       tpad109.exe
 
+[TextSS.net Ver 5.21](http://textss.sakura.ne.jp/index.html)
+
+      TextSS.net.exe
